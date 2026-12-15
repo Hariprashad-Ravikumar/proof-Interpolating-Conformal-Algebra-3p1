@@ -208,9 +208,11 @@ To interpolate the Lorentzian tensor for the Poincar\'e algebra, we start from t
      \end{pmatrix} ,
 \end{align}
 and apply the unitary-type transformation with the involutory matrix given by Equation~(\ref{eqn:interpolation_angle_definition}), namely
+%Authors: Equations (11) and (12) are displayed on two lines and Equation (13) with one definition per line, so that Table 2 fits on one page. The equations themselves are unchanged.
 \begin{align}\label{eqn:Poincare_Matrix_Interpolation_superscripts}
   M_{\muT\nuT}
-  &=\mathcal{R}_{\hat{\mu}}^{{\alpha}}M_{\alpha\beta}\mathcal{R}_{\hat{\nu}}^{{\beta}}=\begin{pmatrix}
+  &=\mathcal{R}_{\hat{\mu}}^{{\alpha}}M_{\alpha\beta}\mathcal{R}_{\hat{\nu}}^{{\beta}} \nonumber\\
+  &=\begin{pmatrix}
     0 & {\mathcal{D}}^{\itP{1}} & {\mathcal{D}}^{\itP{2}} & -K_3\\
     -{\mathcal{D}}^{\itP{1}} & 0 & {J}^{3} & -{\mathcal{K}}^{\itP{1}}\\
     -{\mathcal{D}}^{\itP{2}} & -{J}^{3} & 0 & -{\mathcal{K}}^{\itP{2}}\\
@@ -220,9 +222,9 @@ and apply the unitary-type transformation with the involutory matrix given by Eq
 and
 \begin{align}
   M^{\muT\nuT}
-  =
-  g^{\muT\itP{\alpha}}M_{\itP{\alpha}\itP{\beta}}g^{\itP{\beta}\nuT}
-  =
+  &=
+  g^{\muT\itP{\alpha}}M_{\itP{\alpha}\itP{\beta}}g^{\itP{\beta}\nuT} \nonumber\\
+  &=
   \begin{pmatrix}
     0 & {E}^{\itP{1}} & {E}^{\itP{2}} & K_3\\
     -{E}^{\itP{1}} & 0 & {J}^{3} & -{F}^{\itP{1}}\\
@@ -232,14 +234,14 @@ and
 \end{align}
 where
 \begin{align}\label{eqn:E_F_D_K_Definition_Interpolation_Angle}
-  &E^{\itP{1}}=J^{2}\sin\delta+K^{1}\cos\delta,
-  &&\mathcal{K}^{\itP{1}}=-K^{1}\sin\delta-J^{2}\cos\delta, \nonumber\\
-  &E^{\itP{2}}=K^{2}\cos\delta-J^{1}\sin\delta,
-  &&\mathcal{K}^{\itP{2}}=J^{1}\cos\delta-K^{2}\sin\delta, \nonumber\\
-  &F^{\itP{1}}=K^{1}\sin\delta-J^{2}\cos\delta,
-  &&\mathcal{D}^{\itP{1}}=-K^{1}\cos\delta+J^{2}\sin\delta, \nonumber\\
-  &F^{\itP{2}}=K^{2}\sin\delta+J^{1}\cos\delta,
-  &&\mathcal{D}^{\itP{2}}=-J^{1}\sin\delta-K^{2}\cos\delta.
+  &E^{\itP{1}}=J^{2}\sin\delta+K^{1}\cos\delta, \nonumber\\
+  &E^{\itP{2}}=K^{2}\cos\delta-J^{1}\sin\delta, \nonumber\\
+  &F^{\itP{1}}=K^{1}\sin\delta-J^{2}\cos\delta, \nonumber\\
+  &F^{\itP{2}}=K^{2}\sin\delta+J^{1}\cos\delta, \nonumber\\
+  &\mathcal{K}^{\itP{1}}=-K^{1}\sin\delta-J^{2}\cos\delta, \nonumber\\
+  &\mathcal{K}^{\itP{2}}=J^{1}\cos\delta-K^{2}\sin\delta, \nonumber\\
+  &\mathcal{D}^{\itP{1}}=-K^{1}\cos\delta+J^{2}\sin\delta, \nonumber\\
+  &\mathcal{D}^{\itP{2}}=-J^{1}\sin\delta-K^{2}\cos\delta.
 \end{align}
 In the limit $\delta=\pi/4$, the~interpolating $E^{\itP{j}}$ and $F^{\itP{j}}$ will coincide with the usual $E^{j}$ and $F^{j}$ of LFD.
 Note here that the ``\textasciicircum'' notation is reinstated for $j=1, 2$ to emphasize the angle $\delta$ dependence and that the position of the indices on $K, J, E, F, \mathcal{D}, \mathcal{K}$ won't matter, as~they are not four-vectors: i.e.,~$F_{\itP{1}}=F^{\itP{1}}$, etc.
@@ -348,7 +350,7 @@ $J_{-2,-1}=-D$, $J_{-2,\mu}=-\mathfrak{K}_{\mu}/\sqrt{2}$, and~$J_{-1,\mu}=P_{\m
 \begin{table}[H] 
 
 \footnotesize
-\caption{\hl{Conformal} %MDPI: We removed the vertical lines. Please confirm. Authors: Confirmed.
+\caption{\hl{Conformal} %MDPI: We removed the vertical lines. Please confirm. Authors: Confirmed. We also merged the two parts into one table, with the first column (the row labels) in bold like the header row. To keep the table on one page, we displayed Equations (11)--(13) on more lines; the equations themselves are unchanged.
  algebra $(3+1)$ in the IFD. {Here $K_3$ denotes the longitudinal boost and $\mathfrak{K}_3$ the longitudinal special conformal generator.}\label{tableIFD}}
 
 
@@ -362,65 +364,45 @@ $J_{-2,-1}=-D$, $J_{-2,\mu}=-\mathfrak{K}_{\mu}/\sqrt{2}$, and~$J_{-1,\mu}=P_{\m
  & \boldmath{$\mathfrak{K}_{{0}}$} & \boldmath{$P_{{0}}$} & \boldmath{$D$} & \boldmath{$\mathfrak{K}_{{3}}$} & \boldmath{$P_{{3}}$} & \boldmath{$K_{{3}}$} & \boldmath{$P_{{1}}$} & \boldmath{$P_{{2}}$} & \boldmath{$\mathfrak{K}_{{1}}$} & \boldmath{$\mathfrak{K}_{{2}}$}  & \boldmath{${K}^{{1}}$} & \boldmath{${K}^{{2}}$}  & \boldmath{${J}^{{2}}$} & \boldmath{${J}^{{1}}$} & \boldmath{$J^{{3}}$} \\
  \midrule
  
- $\mathfrak{K}_{{0}}$ &0&$-2iD$&$-i\mathfrak{K}_{{0}}$&0&$-2iK_{{3}}$&${i\mathfrak{K}_{{3}}}$&$2i{K}^{{1}}$&$2i{K}^{{2}}$&0&0&$-i\mathfrak{K}_{{1}}$&$-i\mathfrak{K}_{{2}}$&0&0&0\\
+ \boldmath{$\mathfrak{K}_{{0}}$} &0&$-2iD$&$-i\mathfrak{K}_{{0}}$&0&$-2iK_{{3}}$&${i\mathfrak{K}_{{3}}}$&$2i{K}^{{1}}$&$2i{K}^{{2}}$&0&0&$-i\mathfrak{K}_{{1}}$&$-i\mathfrak{K}_{{2}}$&0&0&0\\
  \midrule 
- $P_{{0}}$ &$2iD$&0&$iP_{{0}}$&${-2iK_{{3}}}$&0&${iP_{{3}}}$&0&0&$2i{K}^{{1}}$&$2i{K}^{{2}}$&$-iP_{{1}}$&$-iP_{{2}}$&0&0&0\\
+ \boldmath{$P_{{0}}$} &$2iD$&0&$iP_{{0}}$&${-2iK_{{3}}}$&0&${iP_{{3}}}$&0&0&$2i{K}^{{1}}$&$2i{K}^{{2}}$&$-iP_{{1}}$&$-iP_{{2}}$&0&0&0\\
  \midrule 
-  $D$ &$i\mathfrak{K}_{{0}}$&$-iP_{{0}}$&0&$i\mathfrak{K}_{{3}}$&$-iP_{{3}}$&0&$-iP_{{1}}$&$-iP_{{2}}$&$i\mathfrak{K}_{{1}}$&$i\mathfrak{K}_{{2}}$&0&0&0&0&0\\
+  \boldmath{$D$} &$i\mathfrak{K}_{{0}}$&$-iP_{{0}}$&0&$i\mathfrak{K}_{{3}}$&$-iP_{{3}}$&0&$-iP_{{1}}$&$-iP_{{2}}$&$i\mathfrak{K}_{{1}}$&$i\mathfrak{K}_{{2}}$&0&0&0&0&0\\
  \midrule 
-  $\mathfrak{K}_{{3}}$ &0&${2iK_{{3}}}$&${-i\mathfrak{K}_{{3}}}$&0&$2iD$&${i\mathfrak{K}_{{0}}}$&${-2i{J}^{{2}}}$&${2i{J}^{{1}}}$&0&0&0&0&${-i\mathfrak{K}_{{1}}}$&${i\mathfrak{K}_{{2}}}$&0\\
+  \boldmath{$\mathfrak{K}_{{3}}$} &0&${2iK_{{3}}}$&${-i\mathfrak{K}_{{3}}}$&0&$2iD$&${i\mathfrak{K}_{{0}}}$&${-2i{J}^{{2}}}$&${2i{J}^{{1}}}$&0&0&0&0&${-i\mathfrak{K}_{{1}}}$&${i\mathfrak{K}_{{2}}}$&0\\
  \midrule 
- $P_{{3}}$ &$2iK_{{3}}$&0&$iP_{{3}}$&$-2iD$&0&${iP_{{0}}}$&0&0&${-2i{J}^{{2}}}$&${2i{J}^{{1}}}$&0&0&${-iP_{{1}}}$&${iP_{{2}}}$&0\\
+ \boldmath{$P_{{3}}$} &$2iK_{{3}}$&0&$iP_{{3}}$&$-2iD$&0&${iP_{{0}}}$&0&0&${-2i{J}^{{2}}}$&${2i{J}^{{1}}}$&0&0&${-iP_{{1}}}$&${iP_{{2}}}$&0\\
  \midrule 
- $K_{{3}}$ &${-i\mathfrak{K}_{{3}}}$&${-iP_{{3}}}$&0&${-i\mathfrak{K}_{{0}}}$&${-iP_{{0}}}$&0&0&0&0&0&$i{J}^{{2}}$&$-i{J}^{{1}}$&${i{K}^{{1}}}$&$-{i{K}^{{2}}}$&0\\
+ \boldmath{$K_{{3}}$} &${-i\mathfrak{K}_{{3}}}$&${-iP_{{3}}}$&0&${-i\mathfrak{K}_{{0}}}$&${-iP_{{0}}}$&0&0&0&0&0&$i{J}^{{2}}$&$-i{J}^{{1}}$&${i{K}^{{1}}}$&$-{i{K}^{{2}}}$&0\\
  
  
  
  
  
- \bottomrule
-\end{tabularx} % if “}” necessary
-\end{adjustwidth}
-\end{table}
-
-\begin{table}[H]\ContinuedFloat
-\footnotesize
-\caption{\textit{Cont.}}
-%\begin{adjustwidth}{-\extralength}{0cm}
-%\centering
-\begin{adjustwidth}{-\extralength}{0cm}
-%\centering %% If there is a figure in wide page, please release command \centering, for Table, ``\textwidth" should be ``\fulllength"
-
-
-\begin{tabularx}{\fulllength}{CCCCCCCCCCCCCCCC }
- \toprule
- & \boldmath{$\mathfrak{K}_{{0}}$} & \boldmath{$P_{{0}}$} & \boldmath{$D$} & \boldmath{$\mathfrak{K}_{{3}}$} & \boldmath{$P_{{3}}$} & \boldmath{$K_{{3}}$} & \boldmath{$P_{{1}}$} & \boldmath{$P_{{2}}$} & \boldmath{$\mathfrak{K}_{{1}}$} & \boldmath{$\mathfrak{K}_{{2}}$}  & \boldmath{${K}^{{1}}$} & \boldmath{${K}^{{2}}$}  & \boldmath{${J}^{{2}}$} & \boldmath{${J}^{{1}}$} & \boldmath{$J^{{3}}$} \\
- 
- 
- 
- 
+\midrule
+\boldmath{$P_{{1}}$} &$-2i{K}^{{1}}$&0&$iP_{{1}}$&${2i{J}^{{2}}}$&0&0&0&0&$-2iD$&$-2iJ^{{3}}$&$-iP_{{0}}$&0&${iP_{{3}}}$&0&$-iP_{{2}}$\\
  \midrule 
-$P_{{1}}$ &$-2i{K}^{{1}}$&0&$iP_{{1}}$&${2i{J}^{{2}}}$&0&0&0&0&$-2iD$&$-2iJ^{{3}}$&$-iP_{{0}}$&0&${iP_{{3}}}$&0&$-iP_{{2}}$\\
+ \boldmath{$P_{{2}}$} &$-2i{K}^{{2}}$&0&$iP_{{2}}$&${-2i{J}^{{1}}}$&0&0&0&0&$2iJ^{{3}}$&$-2iD$&0&$-iP_{{0}}$&0&${-iP_{{3}}}$&$iP_{{1}}$\\
  \midrule 
- $P_{{2}}$ &$-2i{K}^{{2}}$&0&$iP_{{2}}$&${-2i{J}^{{1}}}$&0&0&0&0&$2iJ^{{3}}$&$-2iD$&0&$-iP_{{0}}$&0&${-iP_{{3}}}$&$iP_{{1}}$\\
+  \boldmath{$\mathfrak{K}_{{1}}$} &0&$-2i{K}^{{1}}$&$-i\mathfrak{K}_{{1}}$&0&${2i{J}^{{2}}}$&0&$2iD$&$-2iJ^{{3}}$&0&0&$-i\mathfrak{K}_{{0}}$&0&${i\mathfrak{K}_{{3}}}$&0&$-i\mathfrak{K}_{{2}}$\\
  \midrule 
-  $\mathfrak{K}_{{1}}$ &0&$-2i{K}^{{1}}$&$-i\mathfrak{K}_{{1}}$&0&${2i{J}^{{2}}}$&0&$2iD$&$-2iJ^{{3}}$&0&0&$-i\mathfrak{K}_{{0}}$&0&${i\mathfrak{K}_{{3}}}$&0&$-i\mathfrak{K}_{{2}}$\\
+  \boldmath{$\mathfrak{K}_{{2}}$} &0&$-2i{K}^{{2}}$&$-i\mathfrak{K}_{{2}}$&0&${-2i{J}^{{1}}}$&0&$2iJ^{{3}}$&$2iD$&0&0&0&$-i\mathfrak{K}_{{0}}$&0&${-i\mathfrak{K}_{{3}}}$&$i\mathfrak{K}_{{1}}$\\
  \midrule 
-  $\mathfrak{K}_{{2}}$ &0&$-2i{K}^{{2}}$&$-i\mathfrak{K}_{{2}}$&0&${-2i{J}^{{1}}}$&0&$2iJ^{{3}}$&$2iD$&0&0&0&$-i\mathfrak{K}_{{0}}$&0&${-i\mathfrak{K}_{{3}}}$&$i\mathfrak{K}_{{1}}$\\
+ \boldmath{${K}^{{1}}$} &$i\mathfrak{K}_{{1}}$&$iP_{{1}}$&0&0&0&$-i{J}^{{2}}$&$iP_{{0}}$&0&$i\mathfrak{K}_{{0}}$&0&0&$-iJ^{{3}}$&${-iK_{{3}}}$&0&$-i{K}^{{2}}$\\
  \midrule 
- ${K}^{{1}}$ &$i\mathfrak{K}_{{1}}$&$iP_{{1}}$&0&0&0&$-i{J}^{{2}}$&$iP_{{0}}$&0&$i\mathfrak{K}_{{0}}$&0&0&$-iJ^{{3}}$&${-iK_{{3}}}$&0&$-i{K}^{{2}}$\\
+ \boldmath{${K}^{{2}}$} &$i\mathfrak{K}_{{2}}$&$iP_{{2}}$&0&0&0&$i{J}^{{1}}$&0&$iP_{{0}}$&0&$i\mathfrak{K}_{{0}}$&$iJ^{{3}}$&0&0&${iK_{{3}}}$&$i{K}^{{1}}$\\
  \midrule 
- ${K}^{{2}}$ &$i\mathfrak{K}_{{2}}$&$iP_{{2}}$&0&0&0&$i{J}^{{1}}$&0&$iP_{{0}}$&0&$i\mathfrak{K}_{{0}}$&$iJ^{{3}}$&0&0&${iK_{{3}}}$&$i{K}^{{1}}$\\
+ \boldmath{${J}^{{2}}$} &0&0&0&${i\mathfrak{K}_{{1}}}$&${iP_{{1}}}$&$-i{K}^{{1}}$&$-iP_{{3}}$&0&${-i\mathfrak{K}_{{3}}}$&0&$iK_{{3}}$&0&0&$-iJ^{{3}}$&$i{J}^{{1}}$\\
  \midrule 
- ${J}^{{2}}$ &0&0&0&${i\mathfrak{K}_{{1}}}$&${iP_{{1}}}$&$-i{K}^{{1}}$&$-iP_{{3}}$&0&${-i\mathfrak{K}_{{3}}}$&0&$iK_{{3}}$&0&0&$-iJ^{{3}}$&$i{J}^{{1}}$\\
+\boldmath{${J}^{{1}}$} &0&0&0&${-i\mathfrak{K}_{{2}}}$&${-iP_{{2}}}$&$i{K}^{{2}}$&0&$iP_{{3}}$&0&${i\mathfrak{K}_{{3}}}$&0&$-iK_{{3}}$&$iJ^{{3}}$&0&$-i{J}^{{2}}$\\
  \midrule 
-${J}^{{1}}$ &0&0&0&${-i\mathfrak{K}_{{2}}}$&${-iP_{{2}}}$&$i{K}^{{2}}$&0&$iP_{{3}}$&0&${i\mathfrak{K}_{{3}}}$&0&$-iK_{{3}}$&$iJ^{{3}}$&0&$-i{J}^{{2}}$\\
- \midrule 
- $J^{{3}}$ &0&0&0&0&0&0&$iP_{{2}}$&$-iP_{{1}}$&$i\mathfrak{K}_{{2}}$&$-i\mathfrak{K}_{{1}}$&$i{K}^{{2}}$&$-i{K}^{{1}}$&$-i{J}^{{1}}$&$i{J}^{{2}}$&0\\
+ \boldmath{$J^{{3}}$} &0&0&0&0&0&0&$iP_{{2}}$&$-iP_{{1}}$&$i\mathfrak{K}_{{2}}$&$-i\mathfrak{K}_{{1}}$&$i{K}^{{2}}$&$-i{K}^{{1}}$&$-i{J}^{{1}}$&$i{J}^{{2}}$&0\\
  \bottomrule 
 \end{tabularx}
 \end{adjustwidth}
 \end{table}
+
 %\captionof{table}{Conformal algebra $(3+1)$ in the IFD. {Here $K_3$ denotes the longitudinal boost and $\mathfrak{K}_3$ the longitudinal special conformal generator.}}
 %\label{tableIFD}
 %\end{minipage}
@@ -646,7 +628,7 @@ $\mathfrak{K}_{1,2} = \mathfrak{K}_{1,2}$ & $\mathfrak{K}_{1,2} \to \mathfrak{K}
 %\noindent
 %\begin{minipage}[t]{\textwidth}
 %\centering
-\caption{\hl{Full} %MDPI: We removed the vertical lines. Please confirm. Authors: Confirmed.
+\caption{\hl{Full} %MDPI: We removed the vertical lines. Please confirm. Authors: Confirmed. We also bolded the first column (the row labels), as in Table 2.
  $15 \times 15$ conformal algebra in the interpolation form. {All generators are as defined in Table~\ref{tab:generator_limits}. In~particular, the~special conformal generators are $\mathfrak{K}_{\hat{+}}=\mathfrak{K}_0\cos\delta-\mathfrak{K}_3\sin\delta$ and $\mathfrak{K}_{\hat{-}}=\mathfrak{K}_0\sin\delta+\mathfrak{K}_3\cos\delta$, while the translations are $P_{\hat{+}}=P_0\cos\delta+P_3\sin\delta$ and $P_{\hat{-}}=P_0\sin\delta-P_3\cos\delta$.}}
 \label{tab:full_interpolation}
 %\resizebox{\textwidth}{!}{%
@@ -655,32 +637,32 @@ $\mathfrak{K}_{1,2} = \mathfrak{K}_{1,2}$ & $\mathfrak{K}_{1,2} \to \mathfrak{K}
  & \boldmath{$\mathfrak{K}_{\hat{+}}$} & \boldmath{$P_{\hat{+}}$} & \boldmath{$D_{\hat{+}}$} & \boldmath{$\mathfrak{K}_{\hat{-}}$} & \boldmath{$P_{\hat{-}}$} & \boldmath{$D_{\hat{-}}$} & \boldmath{$P_{1}$} & \boldmath{$P_{2}$} & \boldmath{$\mathfrak{K}_{1}$} & \boldmath{$\mathfrak{K}_{2}$} & \boldmath{$\mathcal{D}^{\hat{1}}$} & \boldmath{$\mathcal{D}^{\hat{2}}$} & \boldmath{$\mathcal{K}^{\hat{1}}$} & \boldmath{$\mathcal{K}^{\hat{2}}$} & \boldmath{$J^{3}$} \\
 \midrule
 
-$\mathfrak{K}_{\hat{+}}$ & $0$ & $-2i[(c+\mathbb{S}s)D_{\hat{+}}+(s-\mathbb{S}c)D_{\hat{-}}]$ & $-i[(c+\mathbb{S}s)\mathfrak{K}_{\hat{+}}+(s-\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & $0$ & $2i\mathbb{C}[sD_{\hat{+}}-cD_{\hat{-}}]$ & $i\mathbb{C}[s\mathfrak{K}_{\hat{+}}-c\mathfrak{K}_{\hat{-}}]$ & $-2i[\mathbb{S}\mathcal{K}^{\hat{1}} + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $-2i[\mathbb{S}\mathcal{K}^{\hat{2}} + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ & $0$ & $i\mathfrak{K}_{1}$ & $i\mathfrak{K}_{2}$ & $0$ & $0$ & $0$ \\
+\boldmath{$\mathfrak{K}_{\hat{+}}$} & $0$ & $-2i[(c+\mathbb{S}s)D_{\hat{+}}+(s-\mathbb{S}c)D_{\hat{-}}]$ & $-i[(c+\mathbb{S}s)\mathfrak{K}_{\hat{+}}+(s-\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & $0$ & $2i\mathbb{C}[sD_{\hat{+}}-cD_{\hat{-}}]$ & $i\mathbb{C}[s\mathfrak{K}_{\hat{+}}-c\mathfrak{K}_{\hat{-}}]$ & $-2i[\mathbb{S}\mathcal{K}^{\hat{1}} + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $-2i[\mathbb{S}\mathcal{K}^{\hat{2}} + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ & $0$ & $i\mathfrak{K}_{1}$ & $i\mathfrak{K}_{2}$ & $0$ & $0$ & $0$ \\
 \midrule
- $P_{\hat{+}}$ & $2i[(c+\mathbb{S}s)D_{\hat{+}}+(s-\mathbb{S}c)D_{\hat{-}}]$ & $0$ & $i[(c+\mathbb{S}s)P_{\hat{+}}+(s-\mathbb{S}c)P_{\hat{-}}]$ & $-2i\mathbb{C}[sD_{\hat{+}}-cD_{\hat{-}}]$ & $0$ & $-i\mathbb{C}[sP_{\hat{+}}-cP_{\hat{-}}]$ & $0$ & $0$ & $-2i\mathcal{D}^{\hat{1}}$ & $-2i\mathcal{D}^{\hat{2}}$ & $i\mathbb{C} P_{1}$ & $i\mathbb{C} P_{2}$ & $i\mathbb{S} P_{1}$ & $i\mathbb{S} P_{2}$ & $0$ \\
+ \boldmath{$P_{\hat{+}}$} & $2i[(c+\mathbb{S}s)D_{\hat{+}}+(s-\mathbb{S}c)D_{\hat{-}}]$ & $0$ & $i[(c+\mathbb{S}s)P_{\hat{+}}+(s-\mathbb{S}c)P_{\hat{-}}]$ & $-2i\mathbb{C}[sD_{\hat{+}}-cD_{\hat{-}}]$ & $0$ & $-i\mathbb{C}[sP_{\hat{+}}-cP_{\hat{-}}]$ & $0$ & $0$ & $-2i\mathcal{D}^{\hat{1}}$ & $-2i\mathcal{D}^{\hat{2}}$ & $i\mathbb{C} P_{1}$ & $i\mathbb{C} P_{2}$ & $i\mathbb{S} P_{1}$ & $i\mathbb{S} P_{2}$ & $0$ \\
 \midrule
- $D_{\hat{+}}$ & $i[(c+\mathbb{S}s)\mathfrak{K}_{\hat{+}}+(s-\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & $-i[(c+\mathbb{S}s)P_{\hat{+}}+(s-\mathbb{S}c)P_{\hat{-}}]$ & $0$ & $-i\mathbb{C}[s\mathfrak{K}_{\hat{+}}-c\mathfrak{K}_{\hat{-}}]$ & $i\mathbb{C}[sP_{\hat{+}}-cP_{\hat{-}}]$ & $0$ & $-ic P_{1}$ & $-ic P_{2}$ & $ic\mathfrak{K}_{1}$ & $ic\mathfrak{K}_{2}$ & $is[\mathbb{C}\mathcal{K}^{\hat{1}} - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $is[\mathbb{C}\mathcal{K}^{\hat{2}} - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $is[\mathbb{S}\mathcal{K}^{\hat{1}} + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $is[\mathbb{S}\mathcal{K}^{\hat{2}} + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ \\
+ \boldmath{$D_{\hat{+}}$} & $i[(c+\mathbb{S}s)\mathfrak{K}_{\hat{+}}+(s-\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & $-i[(c+\mathbb{S}s)P_{\hat{+}}+(s-\mathbb{S}c)P_{\hat{-}}]$ & $0$ & $-i\mathbb{C}[s\mathfrak{K}_{\hat{+}}-c\mathfrak{K}_{\hat{-}}]$ & $i\mathbb{C}[sP_{\hat{+}}-cP_{\hat{-}}]$ & $0$ & $-ic P_{1}$ & $-ic P_{2}$ & $ic\mathfrak{K}_{1}$ & $ic\mathfrak{K}_{2}$ & $is[\mathbb{C}\mathcal{K}^{\hat{1}} - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $is[\mathbb{C}\mathcal{K}^{\hat{2}} - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $is[\mathbb{S}\mathcal{K}^{\hat{1}} + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $is[\mathbb{S}\mathcal{K}^{\hat{2}} + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ \\
 \midrule
- $\mathfrak{K}_{\hat{-}}$ & $0$ & $2i\mathbb{C}[sD_{\hat{+}}-cD_{\hat{-}}]$ & $i\mathbb{C}[s\mathfrak{K}_{\hat{+}}-c\mathfrak{K}_{\hat{-}}]$ & $0$ & $-2i[(c-\mathbb{S}s)D_{\hat{+}}+(s+\mathbb{S}c)D_{\hat{-}}]$ & $-i[(c-\mathbb{S}s)\mathfrak{K}_{\hat{+}}+(s+\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & $2i[\mathbb{C}\mathcal{K}^{\hat{1}} - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $2i[\mathbb{C}\mathcal{K}^{\hat{2}} - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $0$ & $0$ & $0$ & $0$ & $i\mathfrak{K}_{1}$ & $i\mathfrak{K}_{2}$ & $0$ \\
+ \boldmath{$\mathfrak{K}_{\hat{-}}$} & $0$ & $2i\mathbb{C}[sD_{\hat{+}}-cD_{\hat{-}}]$ & $i\mathbb{C}[s\mathfrak{K}_{\hat{+}}-c\mathfrak{K}_{\hat{-}}]$ & $0$ & $-2i[(c-\mathbb{S}s)D_{\hat{+}}+(s+\mathbb{S}c)D_{\hat{-}}]$ & $-i[(c-\mathbb{S}s)\mathfrak{K}_{\hat{+}}+(s+\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & $2i[\mathbb{C}\mathcal{K}^{\hat{1}} - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $2i[\mathbb{C}\mathcal{K}^{\hat{2}} - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $0$ & $0$ & $0$ & $0$ & $i\mathfrak{K}_{1}$ & $i\mathfrak{K}_{2}$ & $0$ \\
 \midrule
- $P_{\hat{-}}$ & $-2i\mathbb{C}[sD_{\hat{+}}-cD_{\hat{-}}]$ & $0$ & $-i\mathbb{C}[sP_{\hat{+}}-cP_{\hat{-}}]$ & $2i[(c-\mathbb{S}s)D_{\hat{+}}+(s+\mathbb{S}c)D_{\hat{-}}]$ & $0$ & $i[(c-\mathbb{S}s)P_{\hat{+}}+(s+\mathbb{S}c)P_{\hat{-}}]$ & $0$ & $0$ & $-2i\mathcal{K}^{\hat{1}}$ & $-2i\mathcal{K}^{\hat{2}}$ & $i\mathbb{S} P_{1}$ & $i\mathbb{S} P_{2}$ & $-i\mathbb{C} P_{1}$ & $-i\mathbb{C} P_{2}$ & $0$ \\
+ \boldmath{$P_{\hat{-}}$} & $-2i\mathbb{C}[sD_{\hat{+}}-cD_{\hat{-}}]$ & $0$ & $-i\mathbb{C}[sP_{\hat{+}}-cP_{\hat{-}}]$ & $2i[(c-\mathbb{S}s)D_{\hat{+}}+(s+\mathbb{S}c)D_{\hat{-}}]$ & $0$ & $i[(c-\mathbb{S}s)P_{\hat{+}}+(s+\mathbb{S}c)P_{\hat{-}}]$ & $0$ & $0$ & $-2i\mathcal{K}^{\hat{1}}$ & $-2i\mathcal{K}^{\hat{2}}$ & $i\mathbb{S} P_{1}$ & $i\mathbb{S} P_{2}$ & $-i\mathbb{C} P_{1}$ & $-i\mathbb{C} P_{2}$ & $0$ \\
 \midrule
- $D_{\hat{-}}$ & $-i\mathbb{C}[s\mathfrak{K}_{\hat{+}}-c\mathfrak{K}_{\hat{-}}]$ & $i\mathbb{C}[sP_{\hat{+}}-cP_{\hat{-}}]$ & $0$ & $i[(c-\mathbb{S}s)\mathfrak{K}_{\hat{+}}+(s+\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & $-i[(c-\mathbb{S}s)P_{\hat{+}}+(s+\mathbb{S}c)P_{\hat{-}}]$ & $0$ & $-is P_{1}$ & $-is P_{2}$ & $is\mathfrak{K}_{1}$ & $is\mathfrak{K}_{2}$ & $-ic[\mathbb{C}\mathcal{K}^{\hat{1}} - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $-ic[\mathbb{C}\mathcal{K}^{\hat{2}} - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $-ic[\mathbb{S}\mathcal{K}^{\hat{1}} + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $-ic[\mathbb{S}\mathcal{K}^{\hat{2}} + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ \\
+ \boldmath{$D_{\hat{-}}$} & $-i\mathbb{C}[s\mathfrak{K}_{\hat{+}}-c\mathfrak{K}_{\hat{-}}]$ & $i\mathbb{C}[sP_{\hat{+}}-cP_{\hat{-}}]$ & $0$ & $i[(c-\mathbb{S}s)\mathfrak{K}_{\hat{+}}+(s+\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & $-i[(c-\mathbb{S}s)P_{\hat{+}}+(s+\mathbb{S}c)P_{\hat{-}}]$ & $0$ & $-is P_{1}$ & $-is P_{2}$ & $is\mathfrak{K}_{1}$ & $is\mathfrak{K}_{2}$ & $-ic[\mathbb{C}\mathcal{K}^{\hat{1}} - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $-ic[\mathbb{C}\mathcal{K}^{\hat{2}} - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $-ic[\mathbb{S}\mathcal{K}^{\hat{1}} + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $-ic[\mathbb{S}\mathcal{K}^{\hat{2}} + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ \\
 \midrule
-$P_{1}$ & $2i[\mathbb{S}\mathcal{K}^{\hat{1}} + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $0$ & $ic P_{1}$ & $-2i[\mathbb{C}\mathcal{K}^{\hat{1}} - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $0$ & $is P_{1}$ & $0$ & $0$ & $-2i[cD_{\hat{+}} + sD_{\hat{-}}]$ & $-2iJ^{3}$ & $i P_{\hat{+}}$ & $0$ & $i P_{\hat{-}}$ & $0$ & $-i P_{2}$ \\
+\boldmath{$P_{1}$} & $2i[\mathbb{S}\mathcal{K}^{\hat{1}} + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $0$ & $ic P_{1}$ & $-2i[\mathbb{C}\mathcal{K}^{\hat{1}} - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $0$ & $is P_{1}$ & $0$ & $0$ & $-2i[cD_{\hat{+}} + sD_{\hat{-}}]$ & $-2iJ^{3}$ & $i P_{\hat{+}}$ & $0$ & $i P_{\hat{-}}$ & $0$ & $-i P_{2}$ \\
 
 
 
 
 
 \midrule
- $P_{2}$ & $2i[\mathbb{S}\mathcal{K}^{\hat{2}} + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ & $ic P_{2}$ & $-2i[\mathbb{C}\mathcal{K}^{\hat{2}} - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $0$ & $is P_{2}$ & $0$ & $0$ & $2iJ^{3}$ & $-2i[cD_{\hat{+}} + sD_{\hat{-}}]$ & $0$ & $i P_{\hat{+}}$ & $0$ & $i P_{\hat{-}}$ & $i P_{1}$ \\
+ \boldmath{$P_{2}$} & $2i[\mathbb{S}\mathcal{K}^{\hat{2}} + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ & $ic P_{2}$ & $-2i[\mathbb{C}\mathcal{K}^{\hat{2}} - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $0$ & $is P_{2}$ & $0$ & $0$ & $2iJ^{3}$ & $-2i[cD_{\hat{+}} + sD_{\hat{-}}]$ & $0$ & $i P_{\hat{+}}$ & $0$ & $i P_{\hat{-}}$ & $i P_{1}$ \\
 \midrule
-$\mathfrak{K}_{1}$ & $0$ & $2i\mathcal{D}^{\hat{1}}$ & $-ic\mathfrak{K}_{1}$ & $0$ & $2i\mathcal{K}^{\hat{1}}$ & $-is\mathfrak{K}_{1}$ & $2i[cD_{\hat{+}} + sD_{\hat{-}}]$ & $-2iJ^{3}$ & $0$ & $0$ & $i[\mathbb{C}\mathfrak{K}_{\hat{+}} + \mathbb{S}\mathfrak{K}_{\hat{-}}]$ & $0$ & $i[\mathbb{S}\mathfrak{K}_{\hat{+}} - \mathbb{C}\mathfrak{K}_{\hat{-}}]$ & $0$ & $-i\mathfrak{K}_{2}$ \\
+\boldmath{$\mathfrak{K}_{1}$} & $0$ & $2i\mathcal{D}^{\hat{1}}$ & $-ic\mathfrak{K}_{1}$ & $0$ & $2i\mathcal{K}^{\hat{1}}$ & $-is\mathfrak{K}_{1}$ & $2i[cD_{\hat{+}} + sD_{\hat{-}}]$ & $-2iJ^{3}$ & $0$ & $0$ & $i[\mathbb{C}\mathfrak{K}_{\hat{+}} + \mathbb{S}\mathfrak{K}_{\hat{-}}]$ & $0$ & $i[\mathbb{S}\mathfrak{K}_{\hat{+}} - \mathbb{C}\mathfrak{K}_{\hat{-}}]$ & $0$ & $-i\mathfrak{K}_{2}$ \\
 \midrule
- $\mathfrak{K}_{2}$ & $0$ & $2i\mathcal{D}^{\hat{2}}$ & $-ic\mathfrak{K}_{2}$ & $0$ & $2i\mathcal{K}^{\hat{2}}$ & $-is\mathfrak{K}_{2}$ & $2iJ^{3}$ & $2i[cD_{\hat{+}} + sD_{\hat{-}}]$ & $0$ & $0$ & $0$ & $i[\mathbb{C}\mathfrak{K}_{\hat{+}} + \mathbb{S}\mathfrak{K}_{\hat{-}}]$ & $0$ & $i[\mathbb{S}\mathfrak{K}_{\hat{+}} - \mathbb{C}\mathfrak{K}_{\hat{-}}]$ & $i\mathfrak{K}_{1}$ \\
+ \boldmath{$\mathfrak{K}_{2}$} & $0$ & $2i\mathcal{D}^{\hat{2}}$ & $-ic\mathfrak{K}_{2}$ & $0$ & $2i\mathcal{K}^{\hat{2}}$ & $-is\mathfrak{K}_{2}$ & $2iJ^{3}$ & $2i[cD_{\hat{+}} + sD_{\hat{-}}]$ & $0$ & $0$ & $0$ & $i[\mathbb{C}\mathfrak{K}_{\hat{+}} + \mathbb{S}\mathfrak{K}_{\hat{-}}]$ & $0$ & $i[\mathbb{S}\mathfrak{K}_{\hat{+}} - \mathbb{C}\mathfrak{K}_{\hat{-}}]$ & $i\mathfrak{K}_{1}$ \\
 \midrule
-$\mathcal{D}^{\hat{1}}$ & $-i\mathfrak{K}_{1}$ & $-i\mathbb{C} P_{1}$ & $-is[\mathbb{C}\mathcal{K}^{\hat{1}} - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $0$ & $-i\mathbb{S} P_{1}$ & $ic[\mathbb{C}\mathcal{K}^{\hat{1}} - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $-i P_{\hat{+}}$ & $0$ & $-i[\mathbb{C}\mathfrak{K}_{\hat{+}} + \mathbb{S}\mathfrak{K}_{\hat{-}}]$ & $0$ & $0$ & $-i\mathbb{C} J^{3}$ & $-i[sD_{\hat{+}} - cD_{\hat{-}}]$ & $-i\mathbb{S} J^{3}$ & $-i\mathcal{D}^{\hat{2}}$ \\
+\boldmath{$\mathcal{D}^{\hat{1}}$} & $-i\mathfrak{K}_{1}$ & $-i\mathbb{C} P_{1}$ & $-is[\mathbb{C}\mathcal{K}^{\hat{1}} - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $0$ & $-i\mathbb{S} P_{1}$ & $ic[\mathbb{C}\mathcal{K}^{\hat{1}} - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $-i P_{\hat{+}}$ & $0$ & $-i[\mathbb{C}\mathfrak{K}_{\hat{+}} + \mathbb{S}\mathfrak{K}_{\hat{-}}]$ & $0$ & $0$ & $-i\mathbb{C} J^{3}$ & $-i[sD_{\hat{+}} - cD_{\hat{-}}]$ & $-i\mathbb{S} J^{3}$ & $-i\mathcal{D}^{\hat{2}}$ \\
 
 
 
@@ -715,7 +697,7 @@ $\mathcal{D}^{\hat{1}}$ & $-i\mathfrak{K}_{1}$ & $-i\mathbb{C} P_{1}$ & $-is[\ma
 
 
 \midrule
- $\mathcal{D}^{\hat{2}}$ & $-i\mathfrak{K}_{2}$ & $-i\mathbb{C} P_{2}$ & $-is[\mathbb{C}\mathcal{K}^{\hat{2}} - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $0$ & $-i\mathbb{S} P_{2}$ & $ic[\mathbb{C}\mathcal{K}^{\hat{2}} - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $0$ & $-i P_{\hat{+}}$ & $0$ & $-i[\mathbb{C}\mathfrak{K}_{\hat{+}} + \mathbb{S}\mathfrak{K}_{\hat{-}}]$ & $i\mathbb{C} J^{3}$ & $0$ & $i\mathbb{S} J^{3}$ & $-i[sD_{\hat{+}} - cD_{\hat{-}}]$ & $i\mathcal{D}^{\hat{1}}$ \\
+ \boldmath{$\mathcal{D}^{\hat{2}}$} & $-i\mathfrak{K}_{2}$ & $-i\mathbb{C} P_{2}$ & $-is[\mathbb{C}\mathcal{K}^{\hat{2}} - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $0$ & $-i\mathbb{S} P_{2}$ & $ic[\mathbb{C}\mathcal{K}^{\hat{2}} - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $0$ & $-i P_{\hat{+}}$ & $0$ & $-i[\mathbb{C}\mathfrak{K}_{\hat{+}} + \mathbb{S}\mathfrak{K}_{\hat{-}}]$ & $i\mathbb{C} J^{3}$ & $0$ & $i\mathbb{S} J^{3}$ & $-i[sD_{\hat{+}} - cD_{\hat{-}}]$ & $i\mathcal{D}^{\hat{1}}$ \\
  
  
  
@@ -724,11 +706,11 @@ $\mathcal{D}^{\hat{1}}$ & $-i\mathfrak{K}_{1}$ & $-i\mathbb{C} P_{1}$ & $-is[\ma
  
  
 \midrule
-$\mathcal{K}^{\hat{1}}$ & $0$ & $-i\mathbb{S} P_{1}$ & $-is[\mathbb{S}\mathcal{K}^{\hat{1}} + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $-i\mathfrak{K}_{1}$ & $i\mathbb{C} P_{1}$ & $ic[\mathbb{S}\mathcal{K}^{\hat{1}} + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $-i P_{\hat{-}}$ & $0$ & $-i[\mathbb{S}\mathfrak{K}_{\hat{+}} - \mathbb{C}\mathfrak{K}_{\hat{-}}]$ & $0$ & $i[sD_{\hat{+}} - cD_{\hat{-}}]$ & $-i\mathbb{S} J^{3}$ & $0$ & $i\mathbb{C} J^{3}$ & $-i\mathcal{K}^{\hat{2}}$ \\
+\boldmath{$\mathcal{K}^{\hat{1}}$} & $0$ & $-i\mathbb{S} P_{1}$ & $-is[\mathbb{S}\mathcal{K}^{\hat{1}} + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $-i\mathfrak{K}_{1}$ & $i\mathbb{C} P_{1}$ & $ic[\mathbb{S}\mathcal{K}^{\hat{1}} + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $-i P_{\hat{-}}$ & $0$ & $-i[\mathbb{S}\mathfrak{K}_{\hat{+}} - \mathbb{C}\mathfrak{K}_{\hat{-}}]$ & $0$ & $i[sD_{\hat{+}} - cD_{\hat{-}}]$ & $-i\mathbb{S} J^{3}$ & $0$ & $i\mathbb{C} J^{3}$ & $-i\mathcal{K}^{\hat{2}}$ \\
 \midrule
- $\mathcal{K}^{\hat{2}}$ & $0$ & $-i\mathbb{S} P_{2}$ & $-is[\mathbb{S}\mathcal{K}^{\hat{2}} + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $-i\mathfrak{K}_{2}$ & $i\mathbb{C} P_{2}$ & $ic[\mathbb{S}\mathcal{K}^{\hat{2}} + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ & $-i P_{\hat{-}}$ & $0$ & $-i[\mathbb{S}\mathfrak{K}_{\hat{+}} - \mathbb{C}\mathfrak{K}_{\hat{-}}]$ & $i\mathbb{S} J^{3}$ & $i[sD_{\hat{+}} - cD_{\hat{-}}]$ & $-i\mathbb{C} J^{3}$ & $0$ & $i\mathcal{K}^{\hat{1}}$ \\
+ \boldmath{$\mathcal{K}^{\hat{2}}$} & $0$ & $-i\mathbb{S} P_{2}$ & $-is[\mathbb{S}\mathcal{K}^{\hat{2}} + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $-i\mathfrak{K}_{2}$ & $i\mathbb{C} P_{2}$ & $ic[\mathbb{S}\mathcal{K}^{\hat{2}} + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ & $-i P_{\hat{-}}$ & $0$ & $-i[\mathbb{S}\mathfrak{K}_{\hat{+}} - \mathbb{C}\mathfrak{K}_{\hat{-}}]$ & $i\mathbb{S} J^{3}$ & $i[sD_{\hat{+}} - cD_{\hat{-}}]$ & $-i\mathbb{C} J^{3}$ & $0$ & $i\mathcal{K}^{\hat{1}}$ \\
 \midrule
- $J^{3}$ & $0$ & $0$ & $0$ & $0$ & $0$ & $0$ & $i P_{2}$ & $-i P_{1}$ & $i\mathfrak{K}_{2}$ & $-i\mathfrak{K}_{1}$ & $i\mathcal{D}^{\hat{2}}$ & $-i\mathcal{D}^{\hat{1}}$ & $i\mathcal{K}^{\hat{2}}$ & $-i\mathcal{K}^{\hat{1}}$ & $0$ \\
+ \boldmath{$J^{3}$} & $0$ & $0$ & $0$ & $0$ & $0$ & $0$ & $i P_{2}$ & $-i P_{1}$ & $i\mathfrak{K}_{2}$ & $-i\mathfrak{K}_{1}$ & $i\mathcal{D}^{\hat{2}}$ & $-i\mathcal{D}^{\hat{1}}$ & $i\mathcal{K}^{\hat{2}}$ & $-i\mathcal{K}^{\hat{1}}$ & $0$ \\
 \bottomrule
 \end{tabularx}%}
 \label{tableinterpolation}
@@ -745,7 +727,7 @@ $\mathcal{K}^{\hat{1}}$ & $0$ & $-i\mathbb{S} P_{1}$ & $-is[\mathbb{S}\mathcal{K
 
 
 \begin{table}[H] 
-\caption{\hl{Conformal} %MDPI: We removed the vertical lines. Please confirm. Authors: Confirmed.
+\caption{\hl{Conformal} %MDPI: We removed the vertical lines. Please confirm. Authors: Confirmed. We also bolded the first column (the row labels), as in Table 2.
  algebra $(3+1)$ in the LFD limit ($\delta \to \pi/4$).\label{tableLFD}}
 
 \footnotesize
@@ -754,31 +736,31 @@ $\mathcal{K}^{\hat{1}}$ & $0$ & $-i\mathbb{S} P_{1}$ & $-is[\mathbb{S}\mathcal{K
  & \boldmath{$\mathfrak{K}_{+}$} & \boldmath{$P_{+}$} & \boldmath{$D_{+}$} & \boldmath{$\mathfrak{K}_{-}$} & \boldmath{$P_{-}$} & \boldmath{$D_{-}$} & \boldmath{$P_{1}$} & \boldmath{$P_{2}$} & \boldmath{$\mathfrak{K}_{1}$} & \boldmath{$\mathfrak{K}_{2}$} & \boldmath{$F^{1}$} & \boldmath{$F^{2}$} & \boldmath{$E^{1}$} & \boldmath{$E^{2}$} & \boldmath{$J^{3}$} \\
 \midrule
 
- $\mathfrak{K}_{+}$ & 0 & $-2i\sqrt{2}D_{+}$ & $-i\sqrt{2}\mathfrak{K}_{+}$ & 0 & 0 & 0 & $2iE^{1}$ & $2iE^{2}$ & 0 & 0 & $-i\mathfrak{K}_{1}$ & $-i\mathfrak{K}_{2}$ & 0 & 0 & 0 \\
+ \boldmath{$\mathfrak{K}_{+}$} & 0 & $-2i\sqrt{2}D_{+}$ & $-i\sqrt{2}\mathfrak{K}_{+}$ & 0 & 0 & 0 & $2iE^{1}$ & $2iE^{2}$ & 0 & 0 & $-i\mathfrak{K}_{1}$ & $-i\mathfrak{K}_{2}$ & 0 & 0 & 0 \\
  \midrule
-  $P_{+}$ & $2i\sqrt{2}D_{+}$ & 0 & $i\sqrt{2}P_{+}$ & 0 & 0 & 0 & 0 & 0 & $2iF^{1}$ & $2iF^{2}$ & 0 & 0 & $-iP_{1}$ & $-iP_{2}$ & 0 \\
+  \boldmath{$P_{+}$} & $2i\sqrt{2}D_{+}$ & 0 & $i\sqrt{2}P_{+}$ & 0 & 0 & 0 & 0 & 0 & $2iF^{1}$ & $2iF^{2}$ & 0 & 0 & $-iP_{1}$ & $-iP_{2}$ & 0 \\
  \midrule
- $D_{+}$ & $i\sqrt{2}\mathfrak{K}_{+}$ & $-i\sqrt{2}P_{+}$ & 0 & 0 & 0 & 0 & $-i\frac{1}{\sqrt{2}}P_{1}$ & $-i\frac{1}{\sqrt{2}}P_{2}$ & $i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & $i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & $-i\frac{1}{\sqrt{2}}F^{1}$ & $-i\frac{1}{\sqrt{2}}F^{2}$ & $i\frac{1}{\sqrt{2}}E^{1}$ & $i\frac{1}{\sqrt{2}}E^{2}$ & 0 \\
+ \boldmath{$D_{+}$} & $i\sqrt{2}\mathfrak{K}_{+}$ & $-i\sqrt{2}P_{+}$ & 0 & 0 & 0 & 0 & $-i\frac{1}{\sqrt{2}}P_{1}$ & $-i\frac{1}{\sqrt{2}}P_{2}$ & $i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & $i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & $-i\frac{1}{\sqrt{2}}F^{1}$ & $-i\frac{1}{\sqrt{2}}F^{2}$ & $i\frac{1}{\sqrt{2}}E^{1}$ & $i\frac{1}{\sqrt{2}}E^{2}$ & 0 \\
  \midrule
-  $\mathfrak{K}_{-}$ & 0 & 0 & 0 & 0 & $-2i\sqrt{2}D_{-}$ & $-i\sqrt{2}\mathfrak{K}_{-}$ & $2iF^{1}$ & $2iF^{2}$ & 0 & 0 & 0 & 0 & $-i\mathfrak{K}_{1}$ & $-i\mathfrak{K}_{2}$ & 0 \\
+  \boldmath{$\mathfrak{K}_{-}$} & 0 & 0 & 0 & 0 & $-2i\sqrt{2}D_{-}$ & $-i\sqrt{2}\mathfrak{K}_{-}$ & $2iF^{1}$ & $2iF^{2}$ & 0 & 0 & 0 & 0 & $-i\mathfrak{K}_{1}$ & $-i\mathfrak{K}_{2}$ & 0 \\
  \midrule
- $P_{-}$ & 0 & 0 & 0 & $2i\sqrt{2}D_{-}$ & 0 & $i\sqrt{2}P_{-}$ & 0 & 0 & $2iE^{1}$ & $2iE^{2}$ & $-iP_{1}$ & $-iP_{2}$ & 0 & 0 & 0 \\
+ \boldmath{$P_{-}$} & 0 & 0 & 0 & $2i\sqrt{2}D_{-}$ & 0 & $i\sqrt{2}P_{-}$ & 0 & 0 & $2iE^{1}$ & $2iE^{2}$ & $-iP_{1}$ & $-iP_{2}$ & 0 & 0 & 0 \\
  \midrule
- $D_{-}$ & 0 & 0 & 0 & $i\sqrt{2}\mathfrak{K}_{-}$ & $-i\sqrt{2}P_{-}$ & 0 & $-i\frac{1}{\sqrt{2}}P_{1}$ & $-i\frac{1}{\sqrt{2}}P_{2}$ & $i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & $i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & $i\frac{1}{\sqrt{2}}F^{1}$ & $i\frac{1}{\sqrt{2}}F^{2}$ & $-i\frac{1}{\sqrt{2}}E^{1}$ & $-i\frac{1}{\sqrt{2}}E^{2}$ & 0 \\
+ \boldmath{$D_{-}$} & 0 & 0 & 0 & $i\sqrt{2}\mathfrak{K}_{-}$ & $-i\sqrt{2}P_{-}$ & 0 & $-i\frac{1}{\sqrt{2}}P_{1}$ & $-i\frac{1}{\sqrt{2}}P_{2}$ & $i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & $i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & $i\frac{1}{\sqrt{2}}F^{1}$ & $i\frac{1}{\sqrt{2}}F^{2}$ & $-i\frac{1}{\sqrt{2}}E^{1}$ & $-i\frac{1}{\sqrt{2}}E^{2}$ & 0 \\
  \midrule
- $P_{1}$ & $-2iE^{1}$ & 0 & $i\frac{1}{\sqrt{2}}P_{1}$ & $-2iF^{1}$ & 0 & $i\frac{1}{\sqrt{2}}P_{1}$ & 0 & 0 & $-i\sqrt{2}(D_{+}+D_{-})$ & $-2iJ^{3}$ & $-iP_{+}$ & 0 & $-iP_{-}$ & 0 & $-iP_{2}$ \\
+ \boldmath{$P_{1}$} & $-2iE^{1}$ & 0 & $i\frac{1}{\sqrt{2}}P_{1}$ & $-2iF^{1}$ & 0 & $i\frac{1}{\sqrt{2}}P_{1}$ & 0 & 0 & $-i\sqrt{2}(D_{+}+D_{-})$ & $-2iJ^{3}$ & $-iP_{+}$ & 0 & $-iP_{-}$ & 0 & $-iP_{2}$ \\
  \midrule
- $P_{2}$ & $-2iE^{2}$ & 0 & $i\frac{1}{\sqrt{2}}P_{2}$ & $-2iF^{2}$ & 0 & $i\frac{1}{\sqrt{2}}P_{2}$ & 0 & 0 & $2iJ^{3}$ & $-i\sqrt{2}(D_{+}+D_{-})$ & 0 & $-iP_{+}$ & 0 & $-iP_{-}$ & $iP_{1}$ \\
+ \boldmath{$P_{2}$} & $-2iE^{2}$ & 0 & $i\frac{1}{\sqrt{2}}P_{2}$ & $-2iF^{2}$ & 0 & $i\frac{1}{\sqrt{2}}P_{2}$ & 0 & 0 & $2iJ^{3}$ & $-i\sqrt{2}(D_{+}+D_{-})$ & 0 & $-iP_{+}$ & 0 & $-iP_{-}$ & $iP_{1}$ \\
  \midrule
-$\mathfrak{K}_{1}$ & 0 & $-2iF^{1}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & 0 & $-2iE^{1}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & $i\sqrt{2}(D_{+}+D_{-})$ & $-2iJ^{3}$ & 0 & 0 & $-i\mathfrak{K}_{-}$ & 0 & $-i\mathfrak{K}_{+}$ & 0 & $-i\mathfrak{K}_{2}$ \\
+\boldmath{$\mathfrak{K}_{1}$} & 0 & $-2iF^{1}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & 0 & $-2iE^{1}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & $i\sqrt{2}(D_{+}+D_{-})$ & $-2iJ^{3}$ & 0 & 0 & $-i\mathfrak{K}_{-}$ & 0 & $-i\mathfrak{K}_{+}$ & 0 & $-i\mathfrak{K}_{2}$ \\
 
 
  \midrule
- $\mathfrak{K}_{2}$ & 0 & $-2iF^{2}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & 0 & $-2iE^{2}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & $2iJ^{3}$ & $i\sqrt{2}(D_{+}+D_{-})$ & 0 & 0 & 0 & $-i\mathfrak{K}_{-}$ & 0 & $-i\mathfrak{K}_{+}$ & $i\mathfrak{K}_{1}$ \\
+ \boldmath{$\mathfrak{K}_{2}$} & 0 & $-2iF^{2}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & 0 & $-2iE^{2}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & $2iJ^{3}$ & $i\sqrt{2}(D_{+}+D_{-})$ & 0 & 0 & 0 & $-i\mathfrak{K}_{-}$ & 0 & $-i\mathfrak{K}_{+}$ & $i\mathfrak{K}_{1}$ \\
  \midrule
- $F^{1}$ & $i\mathfrak{K}_{1}$ & 0 & $i\frac{1}{\sqrt{2}}F^{1}$ & 0 & $iP_{1}$ & $-i\frac{1}{\sqrt{2}}F^{1}$ & $iP_{+}$ & 0 & $i\mathfrak{K}_{-}$ & 0 & 0 & 0 & $-i\frac{1}{\sqrt{2}}(D_{+}-D_{-})$ & $-iJ^{3}$ & $-iF^{2}$\\
+ \boldmath{$F^{1}$} & $i\mathfrak{K}_{1}$ & 0 & $i\frac{1}{\sqrt{2}}F^{1}$ & 0 & $iP_{1}$ & $-i\frac{1}{\sqrt{2}}F^{1}$ & $iP_{+}$ & 0 & $i\mathfrak{K}_{-}$ & 0 & 0 & 0 & $-i\frac{1}{\sqrt{2}}(D_{+}-D_{-})$ & $-iJ^{3}$ & $-iF^{2}$\\
  \midrule
- $F^{2}$ & $i\mathfrak{K}_{2}$ & 0 & $i\frac{1}{\sqrt{2}}F^{2}$ & 0 & $iP_{2}$ & $-i\frac{1}{\sqrt{2}}F^{2}$ & 0 & $iP_{+}$ & 0 & $i\mathfrak{K}_{-}$ & 0 & 0 & $iJ^{3}$ & $-i\frac{1}{\sqrt{2}}(D_{+}-D_{-})$ & $iF^{1}$\\
+ \boldmath{$F^{2}$} & $i\mathfrak{K}_{2}$ & 0 & $i\frac{1}{\sqrt{2}}F^{2}$ & 0 & $iP_{2}$ & $-i\frac{1}{\sqrt{2}}F^{2}$ & 0 & $iP_{+}$ & 0 & $i\mathfrak{K}_{-}$ & 0 & 0 & $iJ^{3}$ & $-i\frac{1}{\sqrt{2}}(D_{+}-D_{-})$ & $iF^{1}$\\
  
  
  
@@ -808,11 +790,11 @@ $\mathfrak{K}_{1}$ & 0 & $-2iF^{1}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & 0
  
  
  \midrule
- $E^{1}$ & 0 & $iP_{1}$ & $-i\frac{1}{\sqrt{2}}E^{1}$ & $i\mathfrak{K}_{1}$ & 0 & $i\frac{1}{\sqrt{2}}E^{1}$ & $iP_{-}$ & 0 & $i\mathfrak{K}_{+}$ & 0 & $i\frac{1}{\sqrt{2}}(D_{+}-D_{-})$ & $-iJ^{3}$ & 0 & 0 & $-iE^{2}$ \\
+ \boldmath{$E^{1}$} & 0 & $iP_{1}$ & $-i\frac{1}{\sqrt{2}}E^{1}$ & $i\mathfrak{K}_{1}$ & 0 & $i\frac{1}{\sqrt{2}}E^{1}$ & $iP_{-}$ & 0 & $i\mathfrak{K}_{+}$ & 0 & $i\frac{1}{\sqrt{2}}(D_{+}-D_{-})$ & $-iJ^{3}$ & 0 & 0 & $-iE^{2}$ \\
  \midrule
-  $E^{2}$ & 0 & $iP_{2}$ & $-i\frac{1}{\sqrt{2}}E^{2}$ & $i\mathfrak{K}_{2}$ & 0 & $i\frac{1}{\sqrt{2}}E^{2}$ & 0 & $iP_{-}$ & 0 & $i\mathfrak{K}_{+}$ & $iJ^{3}$ & $i\frac{1}{\sqrt{2}}(D_{+}-D_{-})$ & 0 & 0 & $iE^{1}$ \\
+  \boldmath{$E^{2}$} & 0 & $iP_{2}$ & $-i\frac{1}{\sqrt{2}}E^{2}$ & $i\mathfrak{K}_{2}$ & 0 & $i\frac{1}{\sqrt{2}}E^{2}$ & 0 & $iP_{-}$ & 0 & $i\mathfrak{K}_{+}$ & $iJ^{3}$ & $i\frac{1}{\sqrt{2}}(D_{+}-D_{-})$ & 0 & 0 & $iE^{1}$ \\
  \midrule
- $J^{3}$ & 0 & 0 & 0 & 0 & 0 & 0 & $iP_{2}$ & $-iP_{1}$ & $i\mathfrak{K}_{2}$ & $-i\mathfrak{K}_{1}$ & $iF^{2}$ & $-iF^{1}$ & $iE^{2}$ & $-iE^{1}$ & 0 \\
+ \boldmath{$J^{3}$} & 0 & 0 & 0 & 0 & 0 & 0 & $iP_{2}$ & $-iP_{1}$ & $i\mathfrak{K}_{2}$ & $-i\mathfrak{K}_{1}$ & $iF^{2}$ & $-iF^{1}$ & $iE^{2}$ & $-iE^{1}$ & 0 \\
  \bottomrule
 \end{tabularx}%}
 \end{table}
