@@ -625,25 +625,26 @@ $\mathfrak{K}_{1,2} = \mathfrak{K}_{1,2}$ & $\mathfrak{K}_{1,2} \to \mathfrak{K}
 %\noindent
 %\begin{minipage}[t]{\textwidth}
 %\centering
-\caption{\hl{Full} %MDPI: We removed the vertical lines. Please confirm. Authors: Confirmed. We also bolded the first column (the row labels), as in Table 2. To balance the two parts, the second part now starts after the row K^2 and some long entries break at a plus or minus sign; the entries themselves are unchanged.
+\caption{\hl{Full} %MDPI: We removed the vertical lines. Please confirm. Authors: Confirmed. We also bolded the first column (the row labels), as in Table 2. We also merged the two parts into one table (the "Cont." part is no longer needed), adjusted the widths of the columns (the total table width and the font size are unchanged), and let long entries break at a plus or minus sign; the entries themselves are unchanged.
  $15 \times 15$ conformal algebra in the interpolation form. {All generators are as defined in Table~\ref{tab:generator_limits}. In~particular, the~special conformal generators are $\mathfrak{K}_{\hat{+}}=\mathfrak{K}_0\cos\delta-\mathfrak{K}_3\sin\delta$ and $\mathfrak{K}_{\hat{-}}=\mathfrak{K}_0\sin\delta+\mathfrak{K}_3\cos\delta$, while the translations are $P_{\hat{+}}=P_0\cos\delta+P_3\sin\delta$ and $P_{\hat{-}}=P_0\sin\delta-P_3\cos\delta$.}}
 \label{tab:full_interpolation}
 %\resizebox{\textwidth}{!}{%
-\begin{tabularx}{\textwidth}{CCCCCCCCCCCCCCCC}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{>{\centering\arraybackslash}p{13.180pt}>{\centering\arraybackslash}p{52.670pt}>{\centering\arraybackslash}p{57.637pt}>{\centering\arraybackslash}p{52.413pt}>{\centering\arraybackslash}p{52.670pt}>{\centering\arraybackslash}p{57.637pt}>{\centering\arraybackslash}p{52.413pt}>{\centering\arraybackslash}p{31.463pt}>{\centering\arraybackslash}p{31.463pt}>{\centering\arraybackslash}p{32.121pt}>{\centering\arraybackslash}p{32.121pt}>{\centering\arraybackslash}p{32.423pt}>{\centering\arraybackslash}p{32.423pt}>{\centering\arraybackslash}p{30.982pt}>{\centering\arraybackslash}p{30.982pt}>{\centering\arraybackslash}p{20.178pt}}
 \toprule
 & \boldmath{$\mathfrak{K}_{\hat{+}}$} & \boldmath{$P_{\hat{+}}$} & \boldmath{$D_{\hat{+}}$} & \boldmath{$\mathfrak{K}_{\hat{-}}$} & \boldmath{$P_{\hat{-}}$} & \boldmath{$D_{\hat{-}}$} & \boldmath{$P_{1}$} & \boldmath{$P_{2}$} & \boldmath{$\mathfrak{K}_{1}$} & \boldmath{$\mathfrak{K}_{2}$} & \boldmath{$\mathcal{D}^{\hat{1}}$} & \boldmath{$\mathcal{D}^{\hat{2}}$} & \boldmath{$\mathcal{K}^{\hat{1}}$} & \boldmath{$\mathcal{K}^{\hat{2}}$} & \boldmath{$J^{3}$} \\
 \midrule
-\boldmath{$\mathfrak{K}_{\hat{+}}$} & $0$ & $-2i[(c+\mathbb{S}s)D_{\hat{+}}+(s-\mathbb{S}c)D_{\hat{-}}]$ & $-i[(c+\mathbb{S}s)\mathfrak{K}_{\hat{+}}+(s-\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $2i\mathbb{C}[sD_{\hat{+}}\allowbreak -cD_{\hat{-}}]$ & \binoppenalty=10000 $i\mathbb{C}[s\mathfrak{K}_{\hat{+}}\allowbreak -c\mathfrak{K}_{\hat{-}}]$ & \binoppenalty=10000 $-2i[\mathbb{S}\mathcal{K}^{\hat{1}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & \binoppenalty=10000 $-2i[\mathbb{S}\mathcal{K}^{\hat{2}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ & $0$ & $i\mathfrak{K}_{1}$ & $i\mathfrak{K}_{2}$ & $0$ & $0$ & $0$ \\
+\boldmath{$\mathfrak{K}_{\hat{+}}$} & $0$ & \binoppenalty=10000 $-2i[(c+\mathbb{S}s)D_{\hat{+}}\allowbreak +(s-\mathbb{S}c)D_{\hat{-}}]$ & \binoppenalty=10000 $-i[(c+\mathbb{S}s)\mathfrak{K}_{\hat{+}}\allowbreak +(s-\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $2i\mathbb{C}[sD_{\hat{+}}\allowbreak -cD_{\hat{-}}]$ & \binoppenalty=10000 $i\mathbb{C}[s\mathfrak{K}_{\hat{+}}\allowbreak -c\mathfrak{K}_{\hat{-}}]$ & \binoppenalty=10000 $-2i[\mathbb{S}\mathcal{K}^{\hat{1}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & \binoppenalty=10000 $-2i[\mathbb{S}\mathcal{K}^{\hat{2}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ & $0$ & $i\mathfrak{K}_{1}$ & $i\mathfrak{K}_{2}$ & $0$ & $0$ & $0$ \\
 \midrule
-\boldmath{$P_{\hat{+}}$} & $2i[(c+\mathbb{S}s)D_{\hat{+}}+(s-\mathbb{S}c)D_{\hat{-}}]$ & $0$ & $i[(c+\mathbb{S}s)P_{\hat{+}}+(s-\mathbb{S}c)P_{\hat{-}}]$ & \binoppenalty=10000 $-2i\mathbb{C}[sD_{\hat{+}}\allowbreak -cD_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $-i\mathbb{C}[sP_{\hat{+}}\allowbreak -cP_{\hat{-}}]$ & $0$ & $0$ & $-2i\mathcal{D}^{\hat{1}}$ & $-2i\mathcal{D}^{\hat{2}}$ & $i\mathbb{C} P_{1}$ & $i\mathbb{C} P_{2}$ & $i\mathbb{S} P_{1}$ & $i\mathbb{S} P_{2}$ & $0$ \\
+\boldmath{$P_{\hat{+}}$} & \binoppenalty=10000 $2i[(c+\mathbb{S}s)D_{\hat{+}}\allowbreak +(s-\mathbb{S}c)D_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $i[(c+\mathbb{S}s)P_{\hat{+}}\allowbreak +(s-\mathbb{S}c)P_{\hat{-}}]$ & \binoppenalty=10000 $-2i\mathbb{C}[sD_{\hat{+}}\allowbreak -cD_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $-i\mathbb{C}[sP_{\hat{+}}\allowbreak -cP_{\hat{-}}]$ & $0$ & $0$ & $-2i\mathcal{D}^{\hat{1}}$ & $-2i\mathcal{D}^{\hat{2}}$ & $i\mathbb{C} P_{1}$ & $i\mathbb{C} P_{2}$ & $i\mathbb{S} P_{1}$ & $i\mathbb{S} P_{2}$ & $0$ \\
 \midrule
-\boldmath{$D_{\hat{+}}$} & $i[(c+\mathbb{S}s)\mathfrak{K}_{\hat{+}}+(s-\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & $-i[(c+\mathbb{S}s)P_{\hat{+}}+(s-\mathbb{S}c)P_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $-i\mathbb{C}[s\mathfrak{K}_{\hat{+}}\allowbreak -c\mathfrak{K}_{\hat{-}}]$ & \binoppenalty=10000 $i\mathbb{C}[sP_{\hat{+}}\allowbreak -cP_{\hat{-}}]$ & $0$ & $-ic P_{1}$ & $-ic P_{2}$ & $ic\mathfrak{K}_{1}$ & $ic\mathfrak{K}_{2}$ & \binoppenalty=10000 $is[\mathbb{C}\mathcal{K}^{\hat{1}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & \binoppenalty=10000 $is[\mathbb{C}\mathcal{K}^{\hat{2}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & \binoppenalty=10000 $is[\mathbb{S}\mathcal{K}^{\hat{1}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & \binoppenalty=10000 $is[\mathbb{S}\mathcal{K}^{\hat{2}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ \\
+\boldmath{$D_{\hat{+}}$} & \binoppenalty=10000 $i[(c+\mathbb{S}s)\mathfrak{K}_{\hat{+}}\allowbreak +(s-\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & \binoppenalty=10000 $-i[(c+\mathbb{S}s)P_{\hat{+}}\allowbreak +(s-\mathbb{S}c)P_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $-i\mathbb{C}[s\mathfrak{K}_{\hat{+}}\allowbreak -c\mathfrak{K}_{\hat{-}}]$ & \binoppenalty=10000 $i\mathbb{C}[sP_{\hat{+}}\allowbreak -cP_{\hat{-}}]$ & $0$ & $-ic P_{1}$ & $-ic P_{2}$ & $ic\mathfrak{K}_{1}$ & $ic\mathfrak{K}_{2}$ & \binoppenalty=10000 $is[\mathbb{C}\mathcal{K}^{\hat{1}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & \binoppenalty=10000 $is[\mathbb{C}\mathcal{K}^{\hat{2}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & \binoppenalty=10000 $is[\mathbb{S}\mathcal{K}^{\hat{1}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & \binoppenalty=10000 $is[\mathbb{S}\mathcal{K}^{\hat{2}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ \\
 \midrule
-\boldmath{$\mathfrak{K}_{\hat{-}}$} & $0$ & \binoppenalty=10000 $2i\mathbb{C}[sD_{\hat{+}}\allowbreak -cD_{\hat{-}}]$ & \binoppenalty=10000 $i\mathbb{C}[s\mathfrak{K}_{\hat{+}}\allowbreak -c\mathfrak{K}_{\hat{-}}]$ & $0$ & $-2i[(c-\mathbb{S}s)D_{\hat{+}}+(s+\mathbb{S}c)D_{\hat{-}}]$ & $-i[(c-\mathbb{S}s)\mathfrak{K}_{\hat{+}}+(s+\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & \binoppenalty=10000 $2i[\mathbb{C}\mathcal{K}^{\hat{1}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & \binoppenalty=10000 $2i[\mathbb{C}\mathcal{K}^{\hat{2}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $0$ & $0$ & $0$ & $0$ & $i\mathfrak{K}_{1}$ & $i\mathfrak{K}_{2}$ & $0$ \\
+\boldmath{$\mathfrak{K}_{\hat{-}}$} & $0$ & \binoppenalty=10000 $2i\mathbb{C}[sD_{\hat{+}}\allowbreak -cD_{\hat{-}}]$ & \binoppenalty=10000 $i\mathbb{C}[s\mathfrak{K}_{\hat{+}}\allowbreak -c\mathfrak{K}_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $-2i[(c-\mathbb{S}s)D_{\hat{+}}\allowbreak +(s+\mathbb{S}c)D_{\hat{-}}]$ & \binoppenalty=10000 $-i[(c-\mathbb{S}s)\mathfrak{K}_{\hat{+}}\allowbreak +(s+\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & \binoppenalty=10000 $2i[\mathbb{C}\mathcal{K}^{\hat{1}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & \binoppenalty=10000 $2i[\mathbb{C}\mathcal{K}^{\hat{2}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & $0$ & $0$ & $0$ & $0$ & $i\mathfrak{K}_{1}$ & $i\mathfrak{K}_{2}$ & $0$ \\
 \midrule
-\boldmath{$P_{\hat{-}}$} & \binoppenalty=10000 $-2i\mathbb{C}[sD_{\hat{+}}\allowbreak -cD_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $-i\mathbb{C}[sP_{\hat{+}}\allowbreak -cP_{\hat{-}}]$ & $2i[(c-\mathbb{S}s)D_{\hat{+}}+(s+\mathbb{S}c)D_{\hat{-}}]$ & $0$ & $i[(c-\mathbb{S}s)P_{\hat{+}}+(s+\mathbb{S}c)P_{\hat{-}}]$ & $0$ & $0$ & $-2i\mathcal{K}^{\hat{1}}$ & $-2i\mathcal{K}^{\hat{2}}$ & $i\mathbb{S} P_{1}$ & $i\mathbb{S} P_{2}$ & $-i\mathbb{C} P_{1}$ & $-i\mathbb{C} P_{2}$ & $0$ \\
+\boldmath{$P_{\hat{-}}$} & \binoppenalty=10000 $-2i\mathbb{C}[sD_{\hat{+}}\allowbreak -cD_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $-i\mathbb{C}[sP_{\hat{+}}\allowbreak -cP_{\hat{-}}]$ & \binoppenalty=10000 $2i[(c-\mathbb{S}s)D_{\hat{+}}\allowbreak +(s+\mathbb{S}c)D_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $i[(c-\mathbb{S}s)P_{\hat{+}}\allowbreak +(s+\mathbb{S}c)P_{\hat{-}}]$ & $0$ & $0$ & $-2i\mathcal{K}^{\hat{1}}$ & $-2i\mathcal{K}^{\hat{2}}$ & $i\mathbb{S} P_{1}$ & $i\mathbb{S} P_{2}$ & $-i\mathbb{C} P_{1}$ & $-i\mathbb{C} P_{2}$ & $0$ \\
 \midrule
-\boldmath{$D_{\hat{-}}$} & \binoppenalty=10000 $-i\mathbb{C}[s\mathfrak{K}_{\hat{+}}\allowbreak -c\mathfrak{K}_{\hat{-}}]$ & \binoppenalty=10000 $i\mathbb{C}[sP_{\hat{+}}\allowbreak -cP_{\hat{-}}]$ & $0$ & $i[(c-\mathbb{S}s)\mathfrak{K}_{\hat{+}}+(s+\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & $-i[(c-\mathbb{S}s)P_{\hat{+}}+(s+\mathbb{S}c)P_{\hat{-}}]$ & $0$ & $-is P_{1}$ & $-is P_{2}$ & $is\mathfrak{K}_{1}$ & $is\mathfrak{K}_{2}$ & \binoppenalty=10000 $-ic[\mathbb{C}\mathcal{K}^{\hat{1}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & \binoppenalty=10000 $-ic[\mathbb{C}\mathcal{K}^{\hat{2}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & \binoppenalty=10000 $-ic[\mathbb{S}\mathcal{K}^{\hat{1}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & \binoppenalty=10000 $-ic[\mathbb{S}\mathcal{K}^{\hat{2}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ \\
+\boldmath{$D_{\hat{-}}$} & \binoppenalty=10000 $-i\mathbb{C}[s\mathfrak{K}_{\hat{+}}\allowbreak -c\mathfrak{K}_{\hat{-}}]$ & \binoppenalty=10000 $i\mathbb{C}[sP_{\hat{+}}\allowbreak -cP_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $i[(c-\mathbb{S}s)\mathfrak{K}_{\hat{+}}\allowbreak +(s+\mathbb{S}c)\mathfrak{K}_{\hat{-}}]$ & \binoppenalty=10000 $-i[(c-\mathbb{S}s)P_{\hat{+}}\allowbreak +(s+\mathbb{S}c)P_{\hat{-}}]$ & $0$ & $-is P_{1}$ & $-is P_{2}$ & $is\mathfrak{K}_{1}$ & $is\mathfrak{K}_{2}$ & \binoppenalty=10000 $-ic[\mathbb{C}\mathcal{K}^{\hat{1}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & \binoppenalty=10000 $-ic[\mathbb{C}\mathcal{K}^{\hat{2}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{2}}]$ & \binoppenalty=10000 $-ic[\mathbb{S}\mathcal{K}^{\hat{1}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & \binoppenalty=10000 $-ic[\mathbb{S}\mathcal{K}^{\hat{2}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{2}}]$ & $0$ \\
 \midrule
 \boldmath{$P_{1}$} & \binoppenalty=10000 $2i[\mathbb{S}\mathcal{K}^{\hat{1}}\allowbreak + \mathbb{C}\mathcal{D}^{\hat{1}}]$ & $0$ & $ic P_{1}$ & \binoppenalty=10000 $-2i[\mathbb{C}\mathcal{K}^{\hat{1}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $0$ & $is P_{1}$ & $0$ & $0$ & \binoppenalty=10000 $-2i[cD_{\hat{+}}\allowbreak + sD_{\hat{-}}]$ & $-2iJ^{3}$ & $i P_{\hat{+}}$ & $0$ & $i P_{\hat{-}}$ & $0$ & $-i P_{2}$ \\
 \midrule
@@ -652,20 +653,6 @@ $\mathfrak{K}_{1,2} = \mathfrak{K}_{1,2}$ & $\mathfrak{K}_{1,2} \to \mathfrak{K}
 \boldmath{$\mathfrak{K}_{1}$} & $0$ & $2i\mathcal{D}^{\hat{1}}$ & $-ic\mathfrak{K}_{1}$ & $0$ & $2i\mathcal{K}^{\hat{1}}$ & $-is\mathfrak{K}_{1}$ & \binoppenalty=10000 $2i[cD_{\hat{+}}\allowbreak + sD_{\hat{-}}]$ & $-2iJ^{3}$ & $0$ & $0$ & \binoppenalty=10000 $i[\mathbb{C}\mathfrak{K}_{\hat{+}}\allowbreak + \mathbb{S}\mathfrak{K}_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $i[\mathbb{S}\mathfrak{K}_{\hat{+}}\allowbreak - \mathbb{C}\mathfrak{K}_{\hat{-}}]$ & $0$ & $-i\mathfrak{K}_{2}$ \\
 \midrule
 \boldmath{$\mathfrak{K}_{2}$} & $0$ & $2i\mathcal{D}^{\hat{2}}$ & $-ic\mathfrak{K}_{2}$ & $0$ & $2i\mathcal{K}^{\hat{2}}$ & $-is\mathfrak{K}_{2}$ & $2iJ^{3}$ & \binoppenalty=10000 $2i[cD_{\hat{+}}\allowbreak + sD_{\hat{-}}]$ & $0$ & $0$ & $0$ & \binoppenalty=10000 $i[\mathbb{C}\mathfrak{K}_{\hat{+}}\allowbreak + \mathbb{S}\mathfrak{K}_{\hat{-}}]$ & $0$ & \binoppenalty=10000 $i[\mathbb{S}\mathfrak{K}_{\hat{+}}\allowbreak - \mathbb{C}\mathfrak{K}_{\hat{-}}]$ & $i\mathfrak{K}_{1}$ \\
-\bottomrule
-\end{tabularx}%} % if “}” necessary
-%\end{adjustwidth}
-\end{table}
-
-\begin{table}[H]\ContinuedFloat
-\footnotesize
-\caption{\textit{Cont.}}
-%\begin{adjustwidth}{-\extralength}{0cm}
-%\centering
-
-\begin{tabularx}{\textwidth}{CCCCCCCCCCCCCCCC}
-\toprule
-& \boldmath{$\mathfrak{K}_{\hat{+}}$} & \boldmath{$P_{\hat{+}}$} & \boldmath{$D_{\hat{+}}$} & \boldmath{$\mathfrak{K}_{\hat{-}}$} & \boldmath{$P_{\hat{-}}$} & \boldmath{$D_{\hat{-}}$} & \boldmath{$P_{1}$} & \boldmath{$P_{2}$} & \boldmath{$\mathfrak{K}_{1}$} & \boldmath{$\mathfrak{K}_{2}$} & \boldmath{$\mathcal{D}^{\hat{1}}$} & \boldmath{$\mathcal{D}^{\hat{2}}$} & \boldmath{$\mathcal{K}^{\hat{1}}$} & \boldmath{$\mathcal{K}^{\hat{2}}$} & \boldmath{$J^{3}$} \\
 \midrule
 \boldmath{$\mathcal{D}^{\hat{1}}$} & $-i\mathfrak{K}_{1}$ & $-i\mathbb{C} P_{1}$ & \binoppenalty=10000 $-is[\mathbb{C}\mathcal{K}^{\hat{1}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $0$ & $-i\mathbb{S} P_{1}$ & \binoppenalty=10000 $ic[\mathbb{C}\mathcal{K}^{\hat{1}}\allowbreak - \mathbb{S}\mathcal{D}^{\hat{1}}]$ & $-i P_{\hat{+}}$ & $0$ & \binoppenalty=10000 $-i[\mathbb{C}\mathfrak{K}_{\hat{+}}\allowbreak + \mathbb{S}\mathfrak{K}_{\hat{-}}]$ & $0$ & $0$ & $-i\mathbb{C} J^{3}$ & \binoppenalty=10000 $-i[sD_{\hat{+}}\allowbreak - cD_{\hat{-}}]$ & $-i\mathbb{S} J^{3}$ & $-i\mathcal{D}^{\hat{2}}$ \\
 \midrule
@@ -677,7 +664,7 @@ $\mathfrak{K}_{1,2} = \mathfrak{K}_{1,2}$ & $\mathfrak{K}_{1,2} \to \mathfrak{K}
 \midrule
 \boldmath{$J^{3}$} & $0$ & $0$ & $0$ & $0$ & $0$ & $0$ & $i P_{2}$ & $-i P_{1}$ & $i\mathfrak{K}_{2}$ & $-i\mathfrak{K}_{1}$ & $i\mathcal{D}^{\hat{2}}$ & $-i\mathcal{D}^{\hat{1}}$ & $i\mathcal{K}^{\hat{2}}$ & $-i\mathcal{K}^{\hat{1}}$ & $0$ \\
 \bottomrule
-\end{tabularx}%}
+\end{tabular}%}
 \label{tableinterpolation}
 %\end{minipage}
 \end{table}
@@ -692,11 +679,12 @@ $\mathfrak{K}_{1,2} = \mathfrak{K}_{1,2}$ & $\mathfrak{K}_{1,2} \to \mathfrak{K}
 
 
 \begin{table}[H] 
-\caption{\hl{Conformal} %MDPI: We removed the vertical lines. Please confirm. Authors: Confirmed. We also bolded the first column (the row labels), as in Table 2.
+\caption{\hl{Conformal} %MDPI: We removed the vertical lines. Please confirm. Authors: Confirmed. We also bolded the first column (the row labels), as in Table 2. We also merged the two parts into one table (the "Cont." part is no longer needed), adjusted the widths of the columns (the total table width and the font size are unchanged), and let long entries break at a plus or minus sign; the entries themselves are unchanged.
  algebra $(3+1)$ in the LFD limit ($\delta \to \pi/4$).\label{tableLFD}}
 
 \footnotesize
-\begin{tabularx}{\textwidth}{ CCCCCCCCCCCCCCCC }
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\centering\arraybackslash}p{12.756pt}>{\centering\arraybackslash}p{29.592pt}>{\centering\arraybackslash}p{36.272pt}>{\centering\arraybackslash}p{31.155pt}>{\centering\arraybackslash}p{29.592pt}>{\centering\arraybackslash}p{36.272pt}>{\centering\arraybackslash}p{31.155pt}>{\centering\arraybackslash}p{54.221pt}>{\centering\arraybackslash}p{54.221pt}>{\centering\arraybackslash}p{41.421pt}>{\centering\arraybackslash}p{41.421pt}>{\centering\arraybackslash}p{53.835pt}>{\centering\arraybackslash}p{53.835pt}>{\centering\arraybackslash}p{60.513pt}>{\centering\arraybackslash}p{60.515pt}>{\centering\arraybackslash}p{18.001pt}}
 \toprule
  & \boldmath{$\mathfrak{K}_{+}$} & \boldmath{$P_{+}$} & \boldmath{$D_{+}$} & \boldmath{$\mathfrak{K}_{-}$} & \boldmath{$P_{-}$} & \boldmath{$D_{-}$} & \boldmath{$P_{1}$} & \boldmath{$P_{2}$} & \boldmath{$\mathfrak{K}_{1}$} & \boldmath{$\mathfrak{K}_{2}$} & \boldmath{$F^{1}$} & \boldmath{$F^{2}$} & \boldmath{$E^{1}$} & \boldmath{$E^{2}$} & \boldmath{$J^{3}$} \\
 \midrule
@@ -713,55 +701,28 @@ $\mathfrak{K}_{1,2} = \mathfrak{K}_{1,2}$ & $\mathfrak{K}_{1,2} \to \mathfrak{K}
  \midrule
  \boldmath{$D_{-}$} & 0 & 0 & 0 & $i\sqrt{2}\mathfrak{K}_{-}$ & $-i\sqrt{2}P_{-}$ & 0 & $-i\frac{1}{\sqrt{2}}P_{1}$ & $-i\frac{1}{\sqrt{2}}P_{2}$ & $i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & $i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & $i\frac{1}{\sqrt{2}}F^{1}$ & $i\frac{1}{\sqrt{2}}F^{2}$ & $-i\frac{1}{\sqrt{2}}E^{1}$ & $-i\frac{1}{\sqrt{2}}E^{2}$ & 0 \\
  \midrule
- \boldmath{$P_{1}$} & $-2iE^{1}$ & 0 & $i\frac{1}{\sqrt{2}}P_{1}$ & $-2iF^{1}$ & 0 & $i\frac{1}{\sqrt{2}}P_{1}$ & 0 & 0 & $-i\sqrt{2}(D_{+}+D_{-})$ & $-2iJ^{3}$ & $-iP_{+}$ & 0 & $-iP_{-}$ & 0 & $-iP_{2}$ \\
+ \boldmath{$P_{1}$} & $-2iE^{1}$ & 0 & $i\frac{1}{\sqrt{2}}P_{1}$ & $-2iF^{1}$ & 0 & $i\frac{1}{\sqrt{2}}P_{1}$ & 0 & 0 & \binoppenalty=10000 $-i\sqrt{2}\allowbreak (D_{+}+D_{-})$ & $-2iJ^{3}$ & $-iP_{+}$ & 0 & $-iP_{-}$ & 0 & $-iP_{2}$ \\
  \midrule
- \boldmath{$P_{2}$} & $-2iE^{2}$ & 0 & $i\frac{1}{\sqrt{2}}P_{2}$ & $-2iF^{2}$ & 0 & $i\frac{1}{\sqrt{2}}P_{2}$ & 0 & 0 & $2iJ^{3}$ & $-i\sqrt{2}(D_{+}+D_{-})$ & 0 & $-iP_{+}$ & 0 & $-iP_{-}$ & $iP_{1}$ \\
+ \boldmath{$P_{2}$} & $-2iE^{2}$ & 0 & $i\frac{1}{\sqrt{2}}P_{2}$ & $-2iF^{2}$ & 0 & $i\frac{1}{\sqrt{2}}P_{2}$ & 0 & 0 & $2iJ^{3}$ & \binoppenalty=10000 $-i\sqrt{2}\allowbreak (D_{+}+D_{-})$ & 0 & $-iP_{+}$ & 0 & $-iP_{-}$ & $iP_{1}$ \\
  \midrule
-\boldmath{$\mathfrak{K}_{1}$} & 0 & $-2iF^{1}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & 0 & $-2iE^{1}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & $i\sqrt{2}(D_{+}+D_{-})$ & $-2iJ^{3}$ & 0 & 0 & $-i\mathfrak{K}_{-}$ & 0 & $-i\mathfrak{K}_{+}$ & 0 & $-i\mathfrak{K}_{2}$ \\
+\boldmath{$\mathfrak{K}_{1}$} & 0 & $-2iF^{1}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & 0 & $-2iE^{1}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{1}$ & \binoppenalty=10000 $i\sqrt{2}\allowbreak (D_{+}+D_{-})$ & $-2iJ^{3}$ & 0 & 0 & $-i\mathfrak{K}_{-}$ & 0 & $-i\mathfrak{K}_{+}$ & 0 & $-i\mathfrak{K}_{2}$ \\
 
 
  \midrule
- \boldmath{$\mathfrak{K}_{2}$} & 0 & $-2iF^{2}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & 0 & $-2iE^{2}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & $2iJ^{3}$ & $i\sqrt{2}(D_{+}+D_{-})$ & 0 & 0 & 0 & $-i\mathfrak{K}_{-}$ & 0 & $-i\mathfrak{K}_{+}$ & $i\mathfrak{K}_{1}$ \\
+ \boldmath{$\mathfrak{K}_{2}$} & 0 & $-2iF^{2}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & 0 & $-2iE^{2}$ & $-i\frac{1}{\sqrt{2}}\mathfrak{K}_{2}$ & $2iJ^{3}$ & \binoppenalty=10000 $i\sqrt{2}\allowbreak (D_{+}+D_{-})$ & 0 & 0 & 0 & $-i\mathfrak{K}_{-}$ & 0 & $-i\mathfrak{K}_{+}$ & $i\mathfrak{K}_{1}$ \\
  \midrule
- \boldmath{$F^{1}$} & $i\mathfrak{K}_{1}$ & 0 & $i\frac{1}{\sqrt{2}}F^{1}$ & 0 & $iP_{1}$ & $-i\frac{1}{\sqrt{2}}F^{1}$ & $iP_{+}$ & 0 & $i\mathfrak{K}_{-}$ & 0 & 0 & 0 & $-i\frac{1}{\sqrt{2}}(D_{+}-D_{-})$ & $-iJ^{3}$ & $-iF^{2}$\\
+ \boldmath{$F^{1}$} & $i\mathfrak{K}_{1}$ & 0 & $i\frac{1}{\sqrt{2}}F^{1}$ & 0 & $iP_{1}$ & $-i\frac{1}{\sqrt{2}}F^{1}$ & $iP_{+}$ & 0 & $i\mathfrak{K}_{-}$ & 0 & 0 & 0 & \binoppenalty=10000 $-i\frac{1}{\sqrt{2}}\allowbreak (D_{+}-D_{-})$ & $-iJ^{3}$ & $-iF^{2}$\\
  \midrule
- \boldmath{$F^{2}$} & $i\mathfrak{K}_{2}$ & 0 & $i\frac{1}{\sqrt{2}}F^{2}$ & 0 & $iP_{2}$ & $-i\frac{1}{\sqrt{2}}F^{2}$ & 0 & $iP_{+}$ & 0 & $i\mathfrak{K}_{-}$ & 0 & 0 & $iJ^{3}$ & $-i\frac{1}{\sqrt{2}}(D_{+}-D_{-})$ & $iF^{1}$\\
- 
- 
- 
- 
-
-
-\bottomrule
-\end{tabularx}%} % if “}” necessary
-%\end{adjustwidth}
-\end{table}
-
-\begin{table}[H]\ContinuedFloat
-%\tablesize{\small}
-\caption{\textit{Cont.}}
-%\begin{adjustwidth}{-\extralength}{0cm}
-%\centering
-
-\footnotesize
-\begin{tabularx}{\textwidth}{ CCCCCCCCCCCCCCCC }
-\toprule
- & \boldmath{$\mathfrak{K}_{+}$} & \boldmath{$P_{+}$} & \boldmath{$D_{+}$} & \boldmath{$\mathfrak{K}_{-}$} & \boldmath{$P_{-}$} & \boldmath{$D_{-}$} & \boldmath{$P_{1}$} & \boldmath{$P_{2}$} & \boldmath{$\mathfrak{K}_{1}$} & \boldmath{$\mathfrak{K}_{2}$} & \boldmath{$F^{1}$} & \boldmath{$F^{2}$} & \boldmath{$E^{1}$} & \boldmath{$E^{2}$} & \boldmath{$J^{3}$} \\
-
-
-
-
- 
- 
- 
+ \boldmath{$F^{2}$} & $i\mathfrak{K}_{2}$ & 0 & $i\frac{1}{\sqrt{2}}F^{2}$ & 0 & $iP_{2}$ & $-i\frac{1}{\sqrt{2}}F^{2}$ & 0 & $iP_{+}$ & 0 & $i\mathfrak{K}_{-}$ & 0 & 0 & $iJ^{3}$ & \binoppenalty=10000 $-i\frac{1}{\sqrt{2}}\allowbreak (D_{+}-D_{-})$ & $iF^{1}$\\
+\midrule
+ \boldmath{$E^{1}$} & 0 & $iP_{1}$ & $-i\frac{1}{\sqrt{2}}E^{1}$ & $i\mathfrak{K}_{1}$ & 0 & $i\frac{1}{\sqrt{2}}E^{1}$ & $iP_{-}$ & 0 & $i\mathfrak{K}_{+}$ & 0 & \binoppenalty=10000 $i\frac{1}{\sqrt{2}}\allowbreak (D_{+}-D_{-})$ & $-iJ^{3}$ & 0 & 0 & $-iE^{2}$ \\
  \midrule
- \boldmath{$E^{1}$} & 0 & $iP_{1}$ & $-i\frac{1}{\sqrt{2}}E^{1}$ & $i\mathfrak{K}_{1}$ & 0 & $i\frac{1}{\sqrt{2}}E^{1}$ & $iP_{-}$ & 0 & $i\mathfrak{K}_{+}$ & 0 & $i\frac{1}{\sqrt{2}}(D_{+}-D_{-})$ & $-iJ^{3}$ & 0 & 0 & $-iE^{2}$ \\
- \midrule
-  \boldmath{$E^{2}$} & 0 & $iP_{2}$ & $-i\frac{1}{\sqrt{2}}E^{2}$ & $i\mathfrak{K}_{2}$ & 0 & $i\frac{1}{\sqrt{2}}E^{2}$ & 0 & $iP_{-}$ & 0 & $i\mathfrak{K}_{+}$ & $iJ^{3}$ & $i\frac{1}{\sqrt{2}}(D_{+}-D_{-})$ & 0 & 0 & $iE^{1}$ \\
+  \boldmath{$E^{2}$} & 0 & $iP_{2}$ & $-i\frac{1}{\sqrt{2}}E^{2}$ & $i\mathfrak{K}_{2}$ & 0 & $i\frac{1}{\sqrt{2}}E^{2}$ & 0 & $iP_{-}$ & 0 & $i\mathfrak{K}_{+}$ & $iJ^{3}$ & \binoppenalty=10000 $i\frac{1}{\sqrt{2}}\allowbreak (D_{+}-D_{-})$ & 0 & 0 & $iE^{1}$ \\
  \midrule
  \boldmath{$J^{3}$} & 0 & 0 & 0 & 0 & 0 & 0 & $iP_{2}$ & $-iP_{1}$ & $i\mathfrak{K}_{2}$ & $-i\mathfrak{K}_{1}$ & $iF^{2}$ & $-iF^{1}$ & $iE^{2}$ & $-iE^{1}$ & 0 \\
- \bottomrule
-\end{tabularx}%}
+\bottomrule
+\end{tabular}%} % if “}” necessary
+%\end{adjustwidth}
 \end{table}
 
 
